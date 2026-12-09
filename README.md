@@ -8,22 +8,24 @@ Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/c/u-bigdih-out
 
 ## The line
 
-> I'm 400m down, no signal until Dec 12 — urgent? Call [name], surface crew. Rescue procedure: they're crew, I'm cargo.
+> I'm 400m down, no signal until Dec 12 — urgent? Call dive control on channel 16. I'm just the cargo.
 
-(117 characters, one line.)
+(100 characters, one line.)
 
 ## Angle
 
 A saturation diver 400 metres down: no signal, a return date, and the
-emergency contact folded in as the rescue procedure — with the diver
-themselves as the cargo being rescued. Warm, dry, and specific enough
-to belong to exactly one person.
+emergency contact folded in as the rescue procedure — dive control on
+channel 16, a real role on a real radio channel, so the line works for
+a stranger with no editing — with the diver themselves as the cargo
+being rescued. Warm, dry, and specific enough to belong to exactly
+one person.
 
 ## How it works
 
 `main.py` (Python standard library only) assembles the line from the
-dive parameters — depth, return date, surface crew — and writes it to
-`/output/entry.txt`.
+dive parameters — depth, return date, dive-control contact — and
+writes it to `/output/entry.txt`.
 
 ```sh
 python3 main.py
