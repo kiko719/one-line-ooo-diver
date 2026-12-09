@@ -8,9 +8,9 @@ Entry for the [Out-of-Office One-Liner Showdown](https://make.fun/c/u-bigdih-out
 
 ## The line
 
-> I'm 400m down, no signal until Dec 12 — urgent? Call the surface crew. That's the rescue procedure; I'm just the cargo.
+> I'm 400m down, no signal until Dec 12 — urgent? Call [name], surface crew. Rescue procedure: they're crew, I'm cargo.
 
-(119 characters, one line.)
+(117 characters, one line.)
 
 ## Angle
 
